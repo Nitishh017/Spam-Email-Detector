@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Free online spam email detector. Check if an email is spam using AI-powered analysis."
+    />
+    <title>Spam Email Detector - Free Online Tool</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav container">
+        <div class="nav-brand">
+          <h1 class="logo">🛡️ SpamGuard</h1>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#detector" class="nav-link">Detector</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h2 class="hero-title">Spam Email Detector</h2>
+          <p style="font-size: larger; color: aquamarine;"></p> </p>
+          <p class="hero-subtitle">
+            Protect yourself from phishing and spam emails. Paste any email
+            content below and get instant analysis powered by advanced detection
+            algorithms.
+          </p>
+          <div class="hero-badges">
+            <span class="badge">100% Free</span>
+            <span class="badge">No Sign-up</span>
+            <span class="badge">Privacy First</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <main class="main" id="detector">
+      <div class="container">
+        <div class="detector-card">
+          <div class="card-header">
+            <h3 class="card-title">Email Content Analyzer</h3>
+            <p class="card-description">
+              
+            </p>
+          </div>
+
+         
+          <div class="input-section">
+            <label for="emailInput" class="input-label">
+              <span>Email Content</span>
+              <small class="input-hint"
+                >All analysis happens in your browser - your data never leaves
+                your device</small
+              >
+            </label>
+
+            <textarea
+              id="emailInput"
+              class="textarea"
+              placeholder="Example: Dear user, you just WON a FREE prize! CLICK HERE now to claim your money...&#10;&#10;Or paste your actual email content here..."
+              rows="8"
+            ></textarea>
+
+            <div class="controls">
+              <button id="checkButton" class="btn btn-primary">
+                <span class="btn-icon">🔍</span>
+                <span>Check for Spam</span>
+              </button>
+              <button id="clearButton" class="btn btn-secondary">
+                <span>Clear</span>
+              </button>
+            </div>
+          </div>
+
+          
+          <section class="result-section" id="resultBox">
+            <div class="result-card">
+              <div class="result-header">
+                <h4 class="result-title">Analysis Result</h4>
+                <div class="result-status" id="resultTag" >
+                  <span class="status-text">Spam ✅ </span>
+                </div>
+              </div>
+
+              <div class="result-body">
+                <div class="score-display">
+                  <p class="score-label">Spam Score</p>
+                  <div class="score-bar-container">
+                    <div class="score-bar" id="scoreBar">
+                      <div class="score-marker" id="scoreMarker"></div>
+                    </div>
+                    <div class="score-value" id="scoreText">0/100</div>
+                  </div>
+                </div>
+
+                <div class="result-details" id="resultDetails">
+                  <p class="details-text muted">
+                    No analysis performed yet. Paste an email and click "Check
+                    for Spam" to begin.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+   
+    <section class="info-section" id="how-it-works">
+      <div class="container">
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-subtitle">
+          Our spam detection uses multiple indicators to analyze emails
+        </p>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🔑</div>
+            <h3 class="feature-title">Keyword Analysis</h3>
+            <p class="feature-description">
+              Scans for common spam keywords like "free", "win", "prize",
+              "urgent", "money", "click here", and many more.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📢</div>
+            <h3 class="feature-title">Capital Letters</h3>
+            <p class="feature-description">
+              Detects excessive use of CAPITAL LETTERS, which is a common spam
+              tactic to grab attention.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🔗</div>
+            <h3 class="feature-title">Link Detection</h3>
+            <p class="feature-description">
+              Counts URLs and links in the email. Multiple suspicious links
+              often indicate spam or phishing attempts.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">⚠️</div>
+            <h3 class="feature-title">Special Characters</h3>
+            <p class="feature-description">
+              Analyzes excessive use of special characters (!, $, %, @, *, #)
+              which are frequently used in spam emails.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="info-section alt" id="about">
+      <div class="container">
+        <h2 class="section-title">About This Tool</h2>
+        <div class="about-content">
+          <p class="about-text">
+            <strong>SpamGuard</strong> is a free, privacy-focused spam email
+            detector that runs entirely in your browser. No data is sent to any
+            server - all analysis happens locally on your device.
+          </p>
+          <p class="about-text">
+            This tool uses a scoring system (0-100) to evaluate emails. A score
+            of 50 or higher indicates the email is likely spam. The analysis
+            considers multiple factors including keywords, formatting, links,
+            and special characters.
+          </p>
+          <p class="about-text">
+            <strong>Note:</strong> This is a basic detection tool. Always use
+            caution with suspicious emails, and never click on links or download
+            attachments from unknown senders.
+          </p>
+        </div>
+      </div>
+    </section>
+
+   
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3 class="footer-logo">🛡️ SpamGuard</h3>
+            <p class="footer-tagline">Free spam detection for everyone</p>
+          </div>
+          <div class="footer-links">
+            <a href="#detector" class="footer-link">Detector</a>
+            <a href="#how-it-works" class="footer-link">How It Works</a>
+            <a href="#about" class="footer-link">About</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="footer-copyright">
+            © 2026 SpamGuard. Made with ❤️ for email security.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+   
+    <script src="script.js"></script>
+  </body>
+</html>
